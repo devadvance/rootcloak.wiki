@@ -22,6 +22,7 @@
 * TV 2 Play - TV 2|Danmark - https://play.google.com/store/apps/d...dk.tv2.tv2play
 * InBank - Phoenix Informatica Bancaria Spa - https://play.google.com/store/apps/d...enixspa.inbank
 * Cubovision - Telecom Italia S.p.a. - https://play.google.com/store/apps/d...lia.cubovision
+* Pokemon Go
 
 _[1] Default app in RootCloak_
 
