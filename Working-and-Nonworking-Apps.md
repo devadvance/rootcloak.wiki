@@ -22,7 +22,6 @@
 * TV 2 Play - TV 2|Danmark - https://play.google.com/store/apps/d...dk.tv2.tv2play
 * InBank - Phoenix Informatica Bancaria Spa - https://play.google.com/store/apps/d...enixspa.inbank
 * Cubovision - Telecom Italia S.p.a. - https://play.google.com/store/apps/d...lia.cubovision
-* Pokemon Go
 
 _[1] Default app in RootCloak_
 
@@ -44,6 +43,8 @@ Method: Most likely detects root via native library. Using FileObserver you can 
 * S-pushTAN - Star Finanz GmbH - https://play.google.com/store/apps/d...ndroid.pushtan  
 Reason: Uses a native library to check for root. There is a callback inside the Java code, so it's possible to intercept that at the Java level, but that can be patched fairly easily.  
 Relevant Files: libshield.so
+* Pokemon Go
+Reason: SafetyNet
 
 **Apps that need more testing/analysis**
 * Good for Enterprise - Good Technology - https://play.google.com/store/apps/d...od.android.gfe  
