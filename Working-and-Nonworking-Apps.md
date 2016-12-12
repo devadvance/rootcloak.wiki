@@ -24,6 +24,7 @@
 * Cubovision - Telecom Italia S.p.a. - https://play.google.com/store/apps/d...lia.cubovision
 * IDNow - IDNow GmbH - https://play.google.com/store/apps/details?id=de.idnow&hl=en
 * DKB-Card-Secure - Deutsche Kreditbank AG - https://play.google.com/store/apps/details?id=com.entersekt.authapp.dkb (Used 3.0-beta_20160731_2 with native hooking. App 1.0.0.86 uses "sh -c  /system/bin/ps  | grep -v substrate | grep -v Superuser | grep -v daemonsu | grep -v rootcloak2 | grep -v supersu | grep ..."
+* PhotoTAN Raiffeisen Schweiz (6.1.2) - Raiffeisen Schweiz Genossenschaft - https://play.google.com/store/apps/details?id=ch.raiffeisen.phototan
 
 _[1] Default app in RootCloak_
 
