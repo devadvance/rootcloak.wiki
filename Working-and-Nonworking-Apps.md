@@ -8,6 +8,8 @@
 * Mobile Pay - Apriva - https://play.google.com/store/apps/d...va.mobile.bams [1]
 * AprivaPay - Apriva - https://play.google.com/store/apps/d...bile.aprivapay [1]
 * IKO - PKO Bank Polski SA - https://play.google.com/store/apps/d...d=pl.pkobp.iko [1]
+   Note: app works, but without HCE contactless payments - native lib check:
+   ``MVCMMOS : (jni/action/response_functions.c:35) void deleteDatabase(): DEVICE IS ROOTED``
 * Bradford Mobile Agent - Bradford Networks - https://play.google.com/store/apps/d...rdnetworks.bma [1]
 * ParcelSend - Australia Post Digital - https://play.google.com/store/apps/d...au.com.auspost [1]
 * Worx Home by Citrix - Zenprise - https://play.google.com/store/apps/d...d=com.zenprise [1]
