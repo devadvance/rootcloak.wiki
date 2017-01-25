@@ -7,6 +7,7 @@
 * Bright House TV - Bright House - https://play.google.com/store/apps/details?id=com.BHTV [1]
 * Mobile Pay - Apriva - https://play.google.com/store/apps/d...va.mobile.bams [1]
 * AprivaPay - Apriva - https://play.google.com/store/apps/d...bile.aprivapay [1]
+* BZWBK24 mobile - Bank Zachodni WBK S.A. - https://play.google.com/store/apps/details?id=pl.bzwbk.bzwbk24
 * IKO - PKO Bank Polski SA - https://play.google.com/store/apps/d...d=pl.pkobp.iko [1]
    Note: app works, but without HCE contactless payments - native lib check:
    ``MVCMMOS : (jni/action/response_functions.c:35) void deleteDatabase(): DEVICE IS ROOTED``
