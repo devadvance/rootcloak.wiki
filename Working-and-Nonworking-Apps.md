@@ -1,6 +1,5 @@
 
 **Apps successfully tested with RootCloak**
-* Nordea Wallet Denmark - Nordea Bank AB - https://play.google.com/store/apps/details?id=dk.nordea.mep.npay&hl=en
 * DME Mail - Excitor - https://play.google.com/store/apps/d...xcitor.dmemail [1]
 * Fox Digital Copy - Fox - https://play.google.com/store/apps/d...ticDigitalCopy [1]
 * DirecTV GenieGo - DirecTV - https://play.google.com/store/apps/d....go.production [1]
