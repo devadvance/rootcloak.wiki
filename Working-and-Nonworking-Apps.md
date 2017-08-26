@@ -36,6 +36,7 @@ _[1] Default app in RootCloak_
 * Puzzles & Dragons - GungHoOnlineEntertainment - https://play.google.com/store/apps/d...=jp.gungho.pad
 * McAfee EMM - McAfee Mobile Security - https://play.google.com/store/apps/d....apps.emmagent
 * Virgin TV Anywhere - Virgin Media - https://play.google.com/store/apps/d...dia.tvanywhere
+* Starling Bank - Starling Bank - https://play.google.com/store/apps/details?id=com.starlingbank.android
 
 **Apps with calls most likely can never be directly intercepted by Xposed**
 * WebTV - Stofa - https://play.google.com/store/apps/d...om.stofa.webtv  
