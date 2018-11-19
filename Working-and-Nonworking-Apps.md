@@ -30,6 +30,7 @@
 * PhotoTAN Raiffeisen Schweiz (6.1.2) - Raiffeisen Schweiz Genossenschaft - https://play.google.com/store/apps/details?id=ch.raiffeisen.phototan
 * IRCTC Rail Connect (2.0.6) https://play.google.com/store/apps/details?id=cris.org.in.prs.ima
 * Vipps - DNB - https://play.google.com/store/apps/details?id=no.dnb.vipps
+* WRC - The Official App - https://play.google.com/store/apps/details?id=laola1.wrc
 
 _[1] Default app in RootCloak_
 
